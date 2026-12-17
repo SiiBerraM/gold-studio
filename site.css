@@ -1,0 +1,12 @@
+body{margin:0;background:#0a0a0a;color:#f4efe2;font-family:Arial,sans-serif;line-height:1.7}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid #2a2418}
+header img{width:44px;height:44px;border-radius:50%}
+header .brand{color:#f3d98b;text-decoration:none;font-weight:bold;font-size:1.2em}
+nav{display:flex;flex-wrap:wrap;gap:14px}
+nav a{color:#d4af37;text-decoration:none}
+main{max-width:780px;margin:0 auto;padding:20px}
+h1{color:#d4af37}h2{color:#f3d98b;margin-top:28px}
+a{color:#d4af37}
+li{margin:4px 0}
+.btn{display:inline-block;background:linear-gradient(135deg,#f3d98b,#d4af37);color:#0a0a0a;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:bold;margin-top:10px}
+footer{border-top:1px solid #2a2418;padding:18px;text-align:center;color:#9b947f}

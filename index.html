@@ -4,112 +4,128 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gold Studio</title>
-<meta name="description" content="Gold Studio is a web app that analyzes your TikTok account with your real numbers and gives practical tips to grow.">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="Gold Studio helps TikTok creators understand their account through their own real numbers and get practical tips on what to change next.">
 <link rel="icon" href="icon.png?v=2">
-<link rel="apple-touch-icon" href="icon.png?v=2">
-<script>if(/[?&](code|error)=/.test(location.search)){location.replace("app.html"+location.search)}</script>
 <style>
-:root{--bg:#0a0a0a;--card:#16140e;--tx:#f6efd8;--mu:#a39a7c;--g:#e5b92e;--g2:#a8801a;--bd:#3a3015}
+:root{--bg:#07070a;--card:#101014;--line:#2a2418;--gold:#d4af37;--gold2:#f3d98b;--txt:#f4efe2;--mut:#9b947f}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(1200px 500px at 50% -10%,#2a200a,#0a0a0a 60%);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Tahoma,sans-serif;line-height:1.65}
-a{color:var(--g)}
-.w{max-width:960px;margin:0 auto;padding:0 18px}
-header{position:sticky;top:0;background:#0a0a0aee;backdrop-filter:blur(8px);border-bottom:1px solid var(--bd);z-index:5}
-.bar{display:flex;align-items:center;gap:12px;padding:10px 0;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);font-weight:800;font-size:1.25em}
-.brand img{width:40px;height:40px;border-radius:10px;border:1px solid var(--g2)}
-nav{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap;font-size:.92em}
-nav a{text-decoration:none;color:var(--mu)}nav a:hover{color:var(--g)}
-.btn{display:inline-block;padding:11px 20px;border-radius:12px;background:linear-gradient(135deg,#f6d55c,#c99a1c);color:#140f00;font-weight:800;text-decoration:none}
-.btn.o{background:transparent;color:var(--g);border:1px solid var(--g2)}
-.hero{text-align:center;padding:56px 0 40px}
-.hero img{width:112px;height:112px;border-radius:26px;border:1px solid var(--g2);box-shadow:0 8px 40px #e5b92e33}
-h1{font-size:2.6em;margin:16px 0 6px;background:linear-gradient(90deg,#fff2b0,#e5b92e,#a8801a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{max-width:620px;margin:0 auto 22px;color:var(--mu);font-size:1.1em}
-h2{color:var(--g);margin:0 0 12px;font-size:1.6em}
-section{padding:34px 0;border-top:1px solid var(--bd)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.card{background:linear-gradient(160deg,#1c1810,#110f09);border:1px solid var(--bd);border-radius:16px;padding:16px}
-.card h3{margin:0 0 6px;color:var(--tx)}
-.card p{margin:0;color:var(--mu);font-size:.95em}
-ol{padding-left:20px}li{margin:6px 0}
-table{width:100%;border-collapse:collapse;font-size:.95em}
-td,th{border:1px solid var(--bd);padding:9px;text-align:left;vertical-align:top}
-th{color:var(--g)}
-code{background:#1c1810;padding:1px 6px;border-radius:6px;color:var(--g)}
-.ar{direction:rtl;text-align:right}
-footer{border-top:1px solid var(--bd);padding:26px 0 40px;color:var(--mu);font-size:.9em}
-footer .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-footer img{width:36px;height:36px;border-radius:9px}
-.sig{margin-left:auto;color:var(--g);letter-spacing:.4px}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",Roboto,Arial,sans-serif;line-height:1.75}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.3px}
+a{color:var(--gold);text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:rgba(7,7,10,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{max-width:1040px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:var(--gold2);font-family:Georgia,serif;font-size:1.3em;font-weight:700}
+.brand img{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold)}
+nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+nav a{color:var(--txt);font-size:.95em;opacity:.85}
+nav a:hover{color:var(--gold2);opacity:1}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold) 60%,#a8852a);color:#0a0a0a;padding:13px 28px;border-radius:14px;font-weight:700;box-shadow:0 8px 28px rgba(212,175,55,.25)}
+.btn.o{background:transparent;color:var(--gold2);border:1px solid var(--gold);box-shadow:none}
+.hero{text-align:center;padding:70px 20px 60px;background:radial-gradient(ellipse at top,rgba(212,175,55,.16),transparent 65%),url("gold-bg.jpg") center/cover}
+.hero img{width:150px;height:150px;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 60px rgba(212,175,55,.35)}
+.hero h1{font-size:3em;margin:22px 0 10px;background:linear-gradient(135deg,var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:620px;margin:0 auto 26px;color:var(--txt);opacity:.9;font-size:1.1em}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+section{max-width:1040px;margin:0 auto;padding:54px 20px}
+section>h2{font-size:2em;color:var(--gold2);margin:0 0 8px;text-align:center}
+section>h2+p{text-align:center;color:var(--mut);max-width:620px;margin:0 auto 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,#14141a,var(--card));border:1px solid var(--line);border-radius:18px;padding:22px;transition:.25s}
+.card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.card h3{margin:0 0 8px;color:var(--gold2);font-size:1.15em}
+.card p{margin:0;color:var(--txt);opacity:.85;font-size:.97em}
+.num{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#0a0a0a;font-weight:700;margin-bottom:12px}
+.sep{height:1px;max-width:1040px;margin:0 auto;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px auto;max-width:760px}
+summary{cursor:pointer;color:var(--gold2);font-weight:600}
+details p{margin:10px 0 0;opacity:.9}
+.perm{list-style:none;padding:0;margin:0;max-width:760px;margin:0 auto}
+.perm li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin:10px 0}
+.perm b{color:var(--gold2)}
+.cta{text-align:center}
+footer{border-top:1px solid var(--line);padding:26px 20px;text-align:center;color:var(--mut);font-size:.93em}
+footer a{margin:0 8px;white-space:nowrap}
+@media(max-width:560px){.hero h1{font-size:2.3em}.hero img{width:120px;height:120px}}
 </style>
 </head>
 <body>
-<header><div class="w bar">
- <a class="brand" href="./"><img src="icon.png?v=2" alt="Gold Studio logo"> Gold Studio</a>
- <nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#data">Your data</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
- <a class="btn" href="app.html">Open the app</a>
+<header><div class="bar">
+<a class="brand" href="./"><img src="icon.png?v=2" alt="Gold Studio logo">Gold Studio</a>
+<nav><a href="#features">Features</a><a href="#how">How it works</a><a href="#data">Your data</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 </div></header>
 
-<main class="w">
 <div class="hero">
- <img src="icon.png?v=2" alt="Gold Studio logo">
- <h1>Gold Studio</h1>
- <p class="lead">Understand your TikTok account through your real numbers, and get clear, practical recommendations on what to change next.</p>
- <a class="btn" href="app.html">Open the app</a> &nbsp; <a class="btn o" href="#how">How it works</a>
+<img src="icon.png?v=2" alt="Gold Studio logo">
+<h1>Gold Studio</h1>
+<p>Understand your TikTok account through your real numbers, and get clear, practical recommendations on what to change next.</p>
+<div class="row"><a class="btn" href="app.html">Open the app</a><a class="btn o" href="#how">How it works</a></div>
 </div>
 
-<section id="features"><h2>What Gold Studio does</h2>
+<div class="sep"></div>
+<section id="features">
+<h2>What Gold Studio does</h2>
+<p>Everything is built around your own account and your own results.</p>
 <div class="grid">
- <div class="card"><h3>Account dashboard</h3><p>Followers, following, likes, videos, views and comments in one place, with a clear overall score and your progress between visits.</p></div>
- <div class="card"><h3>Video performance analysis</h3><p>We compare your recent videos with each other: best and weakest videos, median views, engagement, posting consistency and momentum.</p></div>
- <div class="card"><h3>Practical recommendations</h3><p>Each recommendation comes with the reason, one concrete step to take, and how to measure whether it worked.</p></div>
- <div class="card"><h3>Tasks, points and levels</h3><p>Complete tasks to earn points, climb levels and join community contests.</p></div>
-</div></section>
-
-<section id="how"><h2>How it works</h2>
-<ol>
- <li><b>Open the app</b> at <a href="app.html">app.html</a> and create an account, or continue with TikTok.</li>
- <li><b>Log in with TikTok</b> using TikTok's official Login Kit. You sign in on TikTok itself, and you see exactly which permissions Gold Studio asks for.</li>
- <li><b>Approve access.</b> Gold Studio reads your profile name, your account statistics and the statistics of your own videos.</li>
- <li><b>Get your results.</b> Your dashboard and recommendations appear in the app and update whenever you refresh them.</li>
-</ol></section>
-
-<section id="data"><h2>Your data and permissions</h2>
-<p>Gold Studio only asks for read access. It never posts, comments, follows or changes anything on your TikTok account, and it never asks for your TikTok password.</p>
-<table>
- <tr><th>Permission</th><th>What we read</th><th>Why</th></tr>
- <tr><td><code>user.info.basic</code></td><td>Display name and avatar</td><td>Shows which TikTok account is linked.</td></tr>
- <tr><td><code>user.info.stats</code></td><td>Follower, following, likes and video counts</td><td>Shown on your dashboard.</td></tr>
- <tr><td><code>video.list</code></td><td>Views, likes, comments and shares of your own videos</td><td>Used to compute median views, engagement and posting consistency, and to write your recommendations.</td></tr>
-</table>
-<p>Your data is used only inside the app for you, and is never sold. You can remove Gold Studio's access at any time from your TikTok account settings. Read the full <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
-<p><b>What we do not do:</b> we do not sell or promise followers, likes, views or comments, and we do not guarantee growth results.</p>
+<div class="card"><h3>Account dashboard</h3><p>See your followers, following, likes and video counts in one clean place, with your display name and avatar.</p></div>
+<div class="card"><h3>Performance analysis</h3><p>Median views, engagement rate and posting consistency calculated from your own public videos.</p></div>
+<div class="card"><h3>Practical tips</h3><p>Simple, readable recommendations based on your numbers, so you know what to improve next.</p></div>
+<div class="card"><h3>Points and contests</h3><p>Daily tasks, points and monthly leaderboards that make growing your account more engaging.</p></div>
+<div class="card"><h3>AI content tools</h3><p>Suggestions for scripts, captions, titles and ideas to help you start faster.</p></div>
+<div class="card"><h3>Private by design</h3><p>Your results are shown only to you. We never sell your data.</p></div>
+</div>
+<p class="cta" style="margin-top:22px"><a href="features.html">See all features</a></p>
 </section>
 
-<section id="faq"><h2>Frequently asked questions</h2>
-<div class="card"><h3>Is Gold Studio affiliated with TikTok?</h3><p>No. Gold Studio is an independent service that uses TikTok's official developer APIs with your permission.</p></div><br>
-<div class="card"><h3>Can I delete my account?</h3><p>Yes. You can delete your Gold Studio account from the app at any time, and revoke access from your TikTok settings.</p></div><br>
-<div class="card"><h3>Why are some numbers missing?</h3><p>TikTok does not share watch time, completion rate or saves with third-party apps. Check those inside TikTok's own analytics.</p></div>
+<div class="sep"></div>
+<section id="how">
+<h2>How it works</h2>
+<p>Four simple steps, and you stay in control the whole time.</p>
+<div class="grid">
+<div class="card"><div class="num">1</div><h3>Open the app</h3><p>Create a free account or sign in.</p></div>
+<div class="card"><div class="num">2</div><h3>Link with TikTok</h3><p>Tap Link with TikTok to start TikTok's official login.</p></div>
+<div class="card"><div class="num">3</div><h3>Approve access</h3><p>Review and approve the three permissions on TikTok's own consent screen.</p></div>
+<div class="card"><div class="num">4</div><h3>Read your results</h3><p>Return to your dashboard to see your numbers and tips.</p></div>
+</div>
 </section>
 
-<section id="contact"><h2>About and contact</h2>
-<p>Gold Studio is built and maintained by <b>SiiBerra/P.F.I</b>. Questions, support or data requests: <a href="mailto:berramouhcine13@gmail.com">berramouhcine13@gmail.com</a>.</p>
-<p>TikTok: <a href="https://www.tiktok.com/@berramouhcine" target="_blank" rel="noopener">@berramouhcine</a></p>
+<div class="sep"></div>
+<section id="data">
+<h2>Your data and permissions</h2>
+<p>We ask only for what the app needs, and nothing else.</p>
+<ul class="perm">
+<li><b>user.info.basic</b>: your display name and avatar, shown so you know which account is linked.</li>
+<li><b>user.info.stats</b>: your follower, following, likes and video counts, shown on your dashboard.</li>
+<li><b>video.list</b>: view, like, comment and share counts of your own videos, used to calculate your analysis and tips.</li>
+</ul>
+<p class="cta" style="margin-top:18px">Your data is used only inside the app for you, and is never sold or shared. You can remove access at any time in TikTok settings. Read the full <a href="privacy.html">Privacy Policy</a>.</p>
 </section>
 
-<section class="ar" dir="rtl" lang="ar"><h2>بالعربية</h2>
-<p>جولد ستوديو (Gold Studio) تطبيق ويب يحلّل حسابك على تيك توك بأرقامه الحقيقية، ويقدّم لك توصيات عملية واضحة لتحسين أدائك. تسجّل الدخول عبر تيك توك الرسمي، ونقرأ فقط اسم حسابك وإحصاءاته وإحصاءات فيديوهاتك، ولا نطلب كلمة سرّك ولا ننشر شيئًا نيابة عنك، ولا نبيع بياناتك. نحن لا نبيع متابعين ولا إعجابات ولا مشاهدات.</p>
+<div class="sep"></div>
+<section id="faq">
+<h2>Frequently asked questions</h2>
+<p>Quick answers to common questions.</p>
+<details><summary>Is Gold Studio free?</summary><p>The core features are free. Some extra tools are offered through optional paid plans.</p></details>
+<details><summary>Do I need a TikTok account?</summary><p>Linking TikTok is optional, but the numbers on your dashboard come from your linked account.</p></details>
+<details><summary>Is Gold Studio affiliated with TikTok?</summary><p>No. It is an independent app that connects through TikTok's official login.</p></details>
+<details><summary>Where is my sign-in data stored?</summary><p>On your own device. See the <a href="privacy.html">Privacy Policy</a> for details.</p></details>
+<details><summary>How do I remove access?</summary><p>In the TikTok app go to Settings and privacy, Security and permissions, Apps and services, then remove Gold Studio.</p></details>
 </section>
-</main>
 
-<footer><div class="w">
- <div class="row"><img src="icon.png?v=2" alt="Gold Studio logo"><b>Gold Studio</b>
- <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="app.html">Open the app</a>
- <span class="sig">SiiBerra/P.F.I</span></div>
- <p>&copy; 2026 Gold Studio. Gold Studio is an independent service and is not affiliated with or endorsed by TikTok.</p>
-</div></footer>
+<div class="sep"></div>
+<section id="contact">
+<h2>Contact</h2>
+<p>Questions or requests? We are happy to help.</p>
+<div class="grid">
+<div class="card"><h3>Email</h3><p><a href="mailto:berramouhcine13@gmail.com">berramouhcine13@gmail.com</a></p></div>
+<div class="card"><h3>TikTok</h3><p><a href="https://www.tiktok.com/@berramouhcine">@berramouhcine</a></p></div>
+</div>
+<p class="cta" style="margin-top:28px"><a class="btn" href="app.html">Open the app</a></p>
+</section>
+
+<footer>
+<a href="./">Home</a> · <a href="features.html">Features</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a>
+<p>Gold Studio is not affiliated with or endorsed by TikTok.</p>
+</footer>
 </body>
 </html>
